@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richa Yadav | Digital Marketing Analytics Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for Social Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #f6f9ff, #eef2ff);
+    color: #333;
+    line-height: 1.6;
+    font-size: 25px;
+  }
+
+  /* Navigation */
+  nav {
+    background: #1e1b4b;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  nav a:hover {
+    color: #a5b4fc;
+  }
+
+  /* Sections spacing (gap reduced) */
+  section {
+    padding: 40px 8%;
+  }
+
+  /* Hero Section */
+  .hero {
+    text-align: center;
+    padding-top: 60px;
+    position: relative;
+    color: #1e1b4b;
+  }
+
+  .hero img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+    opacity: 0.75;
+  }
+
+  .hero .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.7);
+    padding: 22px 26px;
+    border-radius: 14px;
+    max-width: 800px;
+    width: 100%;
+  }
+
+  .hero .hero-text h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+  }
+
+  .hero .hero-text p {
+    font-size: 1.05rem;
+  }
+
+  /* Section Heading */
+  h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #312e81;
+    font-size: 2.1rem;
+  }
+
+  /* Cards Layout */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .card {
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 22px;
+    min-height: 260px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  .card img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+
+  /* Section Color Accents */
+  .skills .card {
+    border-left: 6px solid #1e40af;
+  }
+
+  .projects .card {
+    border-left: 6px solid #22c55e;
+  }
+#about .cards {
+  display: flex;
+  justify-content: center;
+}
+
+#about .card {
+  max-width: 900px;
+}
+
+  .contact .card {
+    border-left: 6px solid #f97316;
+  }
+
+  /* Contact links */
+  .contact a {
+    display: inline-block;
+    margin: 6px 0;
+    color: #1e40af;
+    text-decoration: none;
+    transition: color 0.3s, transform 0.3s;
+  }
+
+  .contact a:hover {
+    color: #1e40af;
+    transform: translateX(5px);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .cards {
+      grid-template-columns: 1fr;
+    }
+
+    .hero {
+      padding-top: 40px;
+    }
+
+    .hero .hero-text {
+      position: relative;
+      top: auto;
+      left: auto;
+      transform: none;
+      margin-top: -40px;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+    }
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 22px;
+    background: #1e1b4b;
+    color: #fff;
+    font-size: 0.95rem;
+  }
+</style>
+
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#ugo-experience">U-GO Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThsBRSzeROKcCXx4GJMQ2vRkp_VOmwGcj-FA&s" alt="">
+  <div class="hero-text">
+    <h1>Hi, I’m Richa Yadav 👋</h1>
+    <p>
+    I’m a learner who loves exploring new things 🌱  
+    Currently learning <strong>Business Analysis and Digital Marketing</strong> at NavGurukul, Bangalore.  
+    I enjoy working on small projects, understanding data, and improving my skills step by step.  
+    This website is a small part of my learning journey — welcome 😊
+  </p>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="cards">
+    <div class="card">
+      <p>
+        My name is Richa Yadav, and I come from a small village in Sambhal district, Uttar Pradesh 🌱. I am the first girl from my village to move away from home and study in Bangalore ✈️🏙️, which has been a big and meaningful step in my life.
+
+I am currently pursuing a Business Analysis course and learning Digital Marketing 📊📈, where I am discovering how data, creativity, and strategy come together to support business growth. I am still early in my journey, but I am highly motivated, curious, and eager to learn 🚀.
+
+Coming from a simple background has shaped my determination and work ethic 💪. This portfolio reflects my learning journey, growth mindset, and ambition to build a strong career in the digital world 🌐✨
+      </p>
+    </div>
+
+    
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills & Tools</h2>
+  <div class="cards">
+
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/1648044864/photo/the-idea-is-that-online-marketing-digital-channels-relies-on-internet-to-communicate-and.jpg?s=612x612&w=0&k=20&c=tBHnsR6yAjTReCWf0NxvghXDat7gB5e-ZqtBJWA2cpY=" alt="">
+      <h3>Business & Digital Skills</h3>
+      <p>
+        Basic knowledge of HTML, CSS, and JavaScript, along with growing interest in
+        <strong>Business Analysis and Digital Marketing</strong>.
+        Comfortable using Google Sheets for data understanding and Canva for presentations and visuals.
+      </p>
+    </div>
+
+    <div class="card">
+        <img src="https://i.ytimg.com/vi/Zh1RIdZ0ixw/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gLSglMA8=&rs=AOn4CLC_WHFQeFrMNR74xqdfIVKp6C4SIw" alt="">
+      <h3>Leadership & Responsibility</h3>
+      <p>
+        <strong>Council Member & Food Coordinator – NavGurukul (6 Months):</strong>
+        Managed food coordination, handled daily responsibilities of 100+ student, communicated with students and kitchen staff,
+        and ensured smooth operations in a residential learning environment.
+      </p>
+    </div>
+
+    <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIp1xXWqYBRWAZ_LLVeU5AZRfNATMgJYAG9Q&s" alt="">
+      <h3>Community Work & Social Impact</h3>
+      <p>
+        <strong>Girl Icon – Milaan Foundation (1 Year):</strong>
+        Worked closely with <strong>20 young girls</strong> on confidence building, communication, and leadership.
+        Conducted awareness sessions and supported peer learning.
+      </p>
+      <p>
+        Led and conducted <strong>two Social Action Projects</strong> through <strong>Nukkad Natak</strong>,
+        performed in front of <strong>300+ people</strong>, and managed the full coordination of the plays.
+      </p>
+    </div>
+
+    <div class="card">
+        <img src="https://img.freepik.com/free-photo/hand-arrange-white-letters-as-growth_1384-121.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+      <h3>Communication & Personal Growth</h3>
+      <p>
+        Strong interpersonal and public-speaking skills developed through social work, stage performances,
+        and teamwork. Comfortable explaining ideas clearly, working with diverse groups,
+        and learning from real-world experiences.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="projects" class="projects">
+<h2>Projects Showcase</h2>
+<div class="cards">
+<div class="card">
+<img src="Screenshot 2026-01-17 133952.png" alt="Healthy Food Website">
+<h3><a href="https://richayadv9548.github.io/food-recipe/" target="_blank">Healthy Food Website</a></h3>
+<p>A responsive website built using <strong>HTML & CSS</strong>. Focused on clean design, healthy lifestyle awareness, and user-friendly layout.</p>
+</div>
+
+<div class="card">
+<img src="Screenshot 2026-01-17 134343.png" alt="Calculator App">
+<h3><a href="https://richayadv9548.github.io/Calculator/" target="_blank">Calculator App</a></h3>
+<p>A JavaScript-based calculator that performs basic operations. This project helped me strengthen my logic building and DOM manipulation skills.</p>
+</div>
+
+<div class="card">
+<img src="Screenshot 2026-01-17 134041.png" alt="Interactive Quiz App">
+<h3><a href="https://richayadv9548.github.io/puzzle/" target="_blank">Interactive Quiz App</a></h3>
+<p>A fun quiz application created using <strong>HTML, CSS, and JavaScript</strong> 🎯 Includes multiple questions, instant feedback, and score calculation.</p>
+</div>
+
+<div class="card">
+<img src="Screenshot 2026-01-16 150819.png" alt="Bollywood Film Data Project">
+<h3><a href="https://docs.google.com/spreadsheets/d/1JLgHV292ViJt35Vmv9eWpCH3X4IIk8FYWxqXODsfQpw/edit?gid=1827281376#gid=1827281376" target="_blank">Bollywood Film Data Project</a></h3>
+<p>Worked with Bollywood movie data to understand ratings, trends, and basic analysis. This project connects data thinking with real-world entertainment data.</p>
+</div>
+</div>
+</section>
+
+<section id="certificates" class="skills">
+
+  <h2>Certificates & Achievements</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>
+        <a href="https://drive.google.com/file/d/1XI-nby3mHVtxGOyaOZPlUfVUEYErEW8v/view?usp=drivesdk" target="_blank">
+          AWS AI Course Certificate
+        </a>
+      </h3>
+      <p>
+        Gained a beginner-friendly understanding of Artificial Intelligence concepts and how AI is used
+        in real-world business and technology scenarios.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>
+        <a href="https://drive.google.com/file/d/1_oZDGZkyPNTYg4AFHel7VJ7TNFWmhV7c/view?usp=sharing" target="_blank">
+          Thinker Foundation – Ideathon
+        </a>
+      </h3>
+      <p>
+        Participated in an Ideathon that strengthened my creative thinking,
+        problem-solving ability, and teamwork mindset.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>
+        <a href="https://drive.google.com/file/d/13xBNQsZ1upnJpczM8fmiwsOKieEjdUy9/view?usp=drivesdk" target="_blank">
+          Google Sheets Certificate
+        </a>
+      </h3>
+      <p>
+        Learned to organize data, use formulas, create charts, and perform basic analysis —
+        supporting my interest in analytics and data-driven decision making.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>
+        <a href="https://drive.google.com/file/d/1DeDkoLh35o3TpLSRy9tGScef1Jr3kCTK/view?usp=drivesdk" target="_blank">
+          NavGurukul Academic Award
+        </a>
+      </h3>
+      <p>
+        Recognized for consistent learning, discipline, and active participation
+        throughout the academic journey at NavGurukul.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Digital Marketing Certificate</h3>
+      <p>
+        Built foundational knowledge of SEO, social media marketing, and campaign understanding,
+        with a growing interest in performance analysis.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>NavGurukul – Food Coordinator Certificate</h3>
+      <p>
+        Served as a Food Coordinator at NavGurukul, responsibly managing food planning and teamwork,
+        strengthening leadership, responsibility, and organizational skills.
+      </p>
+    </div>
+
+  </div>
+<!-- </section>
+    <div class="card">
+      <h3>Leadership & Social Responsibility Experience</h3>
+      <p>
+        Certificates and recognition earned through leadership roles, community engagement,
+        and social action projects, reflecting my commitment to responsibility and teamwork.
+      </p>
+    </div>
+
+  </div>
+</section> -->
+
+<section id="ugo-experience">
+  <h2>U-GO Life Skills Experience</h2>
+  <div class="cards">
+
+    <div class="card">
+        <img src="https://media.licdn.com/dms/image/v2/D560BAQG4a3z-OcNj6A/company-logo_200_200/company-logo_200_200/0/1738015328649/ugouniversity_logo?e=2147483647&v=beta&t=fyS6FmoL-nhqkr1JPyIrCQ6ntB0ukVHHJGZIwB2vOLA" alt="">
+      <p>
+        Last year, I attended a 4-day U-GO event organized by an international NGO 🌐. I traveled from Uttar Pradesh to Bangalore ✈️ — my first flight experience, which was exciting and confidence-building ✨.
+
+During the event, I met girls from different states of India 🇮🇳 and interacted with people from the United States 🇺🇸, giving me valuable cross-cultural exposure
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        The event featured multiple interactive sessions on life skills, communication, leadership, and personal growth 🧠💬👩‍💼.
+
+These experiences helped me step out of my comfort zone, think bigger, and gain a global perspective on learning and self-development, while significantly boosting my confidence 🌱✨
+      </p>
+      <p>
+        This experience helped me think bigger, step out of my comfort zone,
+        and understand global perspectives on learning and self-development.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact & Networking</h2>
+  <div class="cards">
+<div class="card">
+    <img src="https://vnctglobal.com/wp-content/uploads/2025/01/job1.jpg" alt="">
+  <p>
+    I’m currently learning Business Analysis at NavGurukul and building my career in
+    <strong>Digital Marketing</strong>. I’m looking for meaningful opportunities where I can work on
+    real marketing strategies, analyze performance, and grow as a confident digital marketing professional.
+  </p>
+</div>
+    <div class="card">
+      <p>Let’s connect 🌱<br><br>
+<footer>
+  <p>📧 Email: <a href="mailto:richayadav@gmail.com">richayadav@gmail.com</a></p>
+</footer>
+        <a href="https://www.facebook.com/profile.php?id=61585941434773" target="_blank"><i class="fab fa-facebook"></i> Facebook</a><br>
+        <a href="https://www.linkedin.com/in/richa-kumari-a9098b375/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a><br>
+        <a href="https://github.com/richayadv9548" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2026 | Richa Yadav • Learning today, leading tomorrow ✨</p></footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+cards.forEach(card => { card.addEventListener('click', () => { card.style.background = '#eef2ff'; setTimeout(() => { card.style.background = '#ffffff'; }, 400); }); });
+const navLinks = document.querySelectorAll('nav a');
+navLinks.forEach(link => { link.addEventListener('click', e => { e.preventDefault(); document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' }); }); });
+window.addEventListener('scroll', () => { let current = ''; document.querySelectorAll('section').forEach(section => { if (scrollY >= section.offsetTop - 120) current = section.getAttribute('id'); }); navLinks.forEach(link => { link.style.color = '#fff'; if (link.getAttribute('href') === '#' + current) link.style.color = '#a5b4fc'; }); });
+</script>
+
+</body>
+</html>
